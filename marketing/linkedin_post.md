@@ -2,7 +2,7 @@
 
 ## Main Post (Copy & Paste — No external link in body)
 
-I just built a 100% local **Neuro-Symbolic Healthcare AI** platform that screens for vocal pathologies offline on consumer hardware (32GB RAM / GTX 1650).
+I just built **v1** of a 100% local **Neuro-Symbolic Healthcare AI** platform that screens for vocal pathologies offline on consumer hardware (32GB RAM / GTX 1650).
 
 Most ML voice projects stop at a Jupyter notebook and an accuracy number. With **VoxPulse AI**, I wanted to see what happens when you combine Signal Processing, Formal Logic, and Local RAG into one auditable clinical triage workflow:
 
@@ -10,6 +10,8 @@ Most ML voice projects stop at a Jupyter notebook and an accuracy number. With *
 • **Noise Stress-Test & Audio Quality Gate:** Built a pre-inference SNR/clipping gate that rejects 100% of severely degraded recordings (`5 dB` SNR + 300–3400 Hz mic bandpass) instead of returning overconfident garbage.
 • **Symbolic Expert System (SWI-Prolog):** Asserts patient acoustic biomarkers (`Jitter`, `Shimmer`, `HNR`, `F0`) + clinical symptoms into 8 formal First-Order Logic rules for an auditable triage trace and gray-zone abstention (`40%–65%`).
 • **100% Local Clinical RAG:** `all-MiniLM-L6-v2` + `FAISS` + local `Ollama` grounded in ENT referral SOPs with exact source citations and zero cloud data leakage.
+
+This is still **v1**—an early open-source foundation—and I'll keep iterating on it (expanding clinical datasets, multi-class pathology differentiation, and deeper acoustic modeling).
 
 GitHub repo link in the first comment 👇
 
