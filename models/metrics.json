@@ -1,0 +1,169 @@
+{
+  "project_name": "VoxPulse AI",
+  "best_model": "Logistic Regression",
+  "calibrated_brier_score": 0.0046,
+  "clinical_threshold": 0.45,
+  "n_samples_total": 100,
+  "n_train": 80,
+  "n_test": 20,
+  "n_features": 43,
+  "models": {
+    "Logistic Regression": {
+      "cv_roc_auc_mean": 1.0,
+      "cv_roc_auc_std": 0.0,
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall_sensitivity": 1.0,
+      "test_specificity": 1.0,
+      "test_f1": 1.0,
+      "test_roc_auc": 1.0,
+      "brier_score": 0.0,
+      "confusion_matrix": [
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.1,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "SVM (RBF)": {
+      "cv_roc_auc_mean": 1.0,
+      "cv_roc_auc_std": 0.0,
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall_sensitivity": 1.0,
+      "test_specificity": 1.0,
+      "test_f1": 1.0,
+      "test_roc_auc": 1.0,
+      "brier_score": 0.0007,
+      "confusion_matrix": [
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.1,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "Random Forest": {
+      "cv_roc_auc_mean": 1.0,
+      "cv_roc_auc_std": 0.0,
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall_sensitivity": 1.0,
+      "test_specificity": 1.0,
+      "test_f1": 1.0,
+      "test_roc_auc": 1.0,
+      "brier_score": 0.0004,
+      "confusion_matrix": [
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.7,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "XGBoost": {
+      "cv_roc_auc_mean": 0.9875,
+      "cv_roc_auc_std": 0.025,
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall_sensitivity": 1.0,
+      "test_specificity": 1.0,
+      "test_f1": 1.0,
+      "test_roc_auc": 1.0,
+      "brier_score": 0.0006,
+      "confusion_matrix": [
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "top_features": {
+    "spectral_centroid_std": 0.03425,
+    "mfcc_2_std": 0.03357,
+    "rms_energy_mean": 0.03345,
+    "f0_std": 0.03345,
+    "shimmer_rel": 0.03343,
+    "rms_energy_std": 0.0331,
+    "jitter_rel": 0.03293,
+    "spectral_centroid_mean": 0.03248,
+    "zcr_mean": 0.03157,
+    "mfcc_2_mean": 0.03061,
+    "mfcc_6_std": 0.03053,
+    "zcr_std": 0.03046,
+    "spectral_bandwidth_mean": 0.03045,
+    "mfcc_3_std": 0.03001,
+    "mfcc_1_mean": 0.02935
+  }
+}

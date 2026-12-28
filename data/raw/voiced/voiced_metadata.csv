@@ -1,0 +1,209 @@
+filename,wav_path,patient_id,label,diagnosis_notes
+voice001.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice001.wav,voice001,1,<age>: 32  <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice002.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice002.wav,voice002,0,<age>: 55  <sex>: m <diagnoses>: healthy <medications>: none
+voice003.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice003.wav,voice003,1,<age>: 34  <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice004.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice004.wav,voice004,1,<age>: 28  <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice005.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice005.wav,voice005,1,<age>: 54  <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice006.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice006.wav,voice006,1,<age>: 41  <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice007.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice007.wav,voice007,1,<age>: 41  <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice008.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice008.wav,voice008,1,<age>: 51  <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice009.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice009.wav,voice009,1,<age>: 53  <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice010.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice010.wav,voice010,1,<age>: 47  <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice011.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice011.wav,voice011,1,<age>: 55  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice012.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice012.wav,voice012,1,<age>: 56  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice013.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice013.wav,voice013,1,<age>: 42  <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice014.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice014.wav,voice014,1,<age>: 31  <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice015.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice015.wav,voice015,1,<age>: 55  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice016.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice016.wav,voice016,1,<age>: 50  <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice017.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice017.wav,voice017,1,<age>: 56  <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice018.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice018.wav,voice018,1,<age>: 57  <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice019.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice019.wav,voice019,0,<age>: 46  <sex>: f <diagnoses>: healthy <medications>: none
+voice020.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice020.wav,voice020,1,<age>: 53  <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice021.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice021.wav,voice021,1,<age>: 49  <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice022.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice022.wav,voice022,1,<age>: 53  <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice023.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice023.wav,voice023,1,<age>: 60  <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice024.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice024.wav,voice024,0,<age>: 38  <sex>: m <diagnoses>: healthy <medications>: none
+voice025.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice025.wav,voice025,0,<age>: 45  <sex>: m <diagnoses>: healthy <medications>: none
+voice026.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice026.wav,voice026,1,<age>: 34  <sex>: m <diagnoses>: hypokinetic dysphonia <medications>: none
+voice027.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice027.wav,voice027,1,<age>: 44  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice028.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice028.wav,voice028,1,<age>: 51  <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice029.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice029.wav,voice029,1,<age>: 36  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice030.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice030.wav,voice030,1,<age>: 39  <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice031.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice031.wav,voice031,1,<age>: 58  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice032.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice032.wav,voice032,0,<age>: 35  <sex>: m <diagnoses>: healthy <medications>: none
+voice033.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice033.wav,voice033,1,<age>: 52  <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice034.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice034.wav,voice034,0,<age>: 56  <sex>: f <diagnoses>: healthy <medications>: none
+voice035.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice035.wav,voice035,1,<age>: 48  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice036.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice036.wav,voice036,1,<age>: 38  <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice037.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice037.wav,voice037,1,<age>: 56  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice038.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice038.wav,voice038,1,<age>: 33  <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice039.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice039.wav,voice039,1,<age>: 44  <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice040.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice040.wav,voice040,0,<age>: 30  <sex>: m <diagnoses>: healthy <medications>: none
+voice041.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice041.wav,voice041,1,<age>: 34  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice042.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice042.wav,voice042,1,<age>: 39  <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice043.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice043.wav,voice043,1,<age>: 38  <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice044.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice044.wav,voice044,1,<age>: 38  <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice045.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice045.wav,voice045,0,<age>: 42  <sex>: f <diagnoses>: healthy <medications>: none
+voice046.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice046.wav,voice046,1,<age>: 43  <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice047.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice047.wav,voice047,1,<age>: 46  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice048.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice048.wav,voice048,1,<age>: 49  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice049.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice049.wav,voice049,0,<age>: 44  <sex>: f <diagnoses>: healthy <medications>: none
+voice050.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice050.wav,voice050,1,<age>: 41  <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice051.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice051.wav,voice051,0,<age>: 62  <sex>: f <diagnoses>: healthy <medications>: none
+voice052.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice052.wav,voice052,1,<age>: 34  <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice053.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice053.wav,voice053,1,<age>: 60  <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice054.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice054.wav,voice054,1,<age>: 60  <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice055.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice055.wav,voice055,1,<age>: 46  <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice056.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice056.wav,voice056,1,<age>: 54  <sex>: f <diagnoses>:  hypokinetic dysphonia <medications>: none
+voice057.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice057.wav,voice057,1,<age>: 68  <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice058.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice058.wav,voice058,1,<age>: 26 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice059.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice059.wav,voice059,1,<age>: 39 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice060.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice060.wav,voice060,0,<age>: 39 <sex>: m <diagnoses>: healthy <medications>: none
+voice061.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice061.wav,voice061,0,<age>: 33 <sex>: f <diagnoses>: healthy <medications>: none
+voice062.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice062.wav,voice062,1,<age>: 36 <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice063.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice063.wav,voice063,1,<age>: 52 <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice064.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice064.wav,voice064,1,<age>: 39 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice065.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice065.wav,voice065,1,<age>: 60 <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice066.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice066.wav,voice066,1,<age>: 51 <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice067.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice067.wav,voice067,0,<age>: 51 <sex>: f <diagnoses>: healthy <medications>: none
+voice068.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice068.wav,voice068,1,<age>: 59 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice069.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice069.wav,voice069,1,<age>: 63 <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice070.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice070.wav,voice070,0,<age>: 39 <sex>: f <diagnoses>: healthy <medications>: none
+voice071.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice071.wav,voice071,1,<age>: 35 <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice072.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice072.wav,voice072,1,<age>: 32 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice073.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice073.wav,voice073,1,<age>: 56 <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice074.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice074.wav,voice074,1,<age>: 63 <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice075.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice075.wav,voice075,1,<age>: 30 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice076.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice076.wav,voice076,1,<age>: 27 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice077.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice077.wav,voice077,1,<age>: 42 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice078.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice078.wav,voice078,1,<age>: 53 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice079.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice079.wav,voice079,1,<age>: 52 <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice080.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice080.wav,voice080,1,<age>: 57 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice081.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice081.wav,voice081,1,<age>: 31 <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice082.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice082.wav,voice082,1,<age>: 64 <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice083.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice083.wav,voice083,1,<age>: 48 <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice084.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice084.wav,voice084,1,<age>: 48 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice085.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice085.wav,voice085,0,<age>: 31 <sex>: f <diagnoses>: healthy <medications>: none
+voice086.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice086.wav,voice086,1,<age>: 27 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice087.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice087.wav,voice087,1,<age>: 61 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice088.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice088.wav,voice088,1,<age>: 70 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice089.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice089.wav,voice089,1,<age>: 63 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice090.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice090.wav,voice090,0,<age>: 21 <sex>: f <diagnoses>: healthy <medications>: none
+voice091.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice091.wav,voice091,0,<age>: 55 <sex>: m <diagnoses>: healthy <medications>: none
+voice092.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice092.wav,voice092,0,<age>: 66 <sex>: m <diagnoses>: healthy <medications>: none
+voice093.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice093.wav,voice093,1,<age>: 49 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice094.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice094.wav,voice094,1,<age>: 67 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice095.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice095.wav,voice095,0,<age>: 24 <sex>: m <diagnoses>: healthy <medications>: none
+voice096.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice096.wav,voice096,0,<age>: 30 <sex>: f <diagnoses>: healthy <medications>: none
+voice097.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice097.wav,voice097,0,<age>: 26 <sex>: f <diagnoses>: healthy <medications>: none
+voice098.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice098.wav,voice098,0,<age>: 23 <sex>: f <diagnoses>: healthy <medications>: none
+voice099.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice099.wav,voice099,0,<age>: 29 <sex>: m <diagnoses>: healthy <medications>: none
+voice100.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice100.wav,voice100,0,<age>: 24 <sex>: m <diagnoses>: healthy <medications>: none
+voice101.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice101.wav,voice101,0,<age>: 60 <sex>: m <diagnoses>: healthy <medications>: none
+voice102.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice102.wav,voice102,0,<age>: 43 <sex>: f <diagnoses>: healthy <medications>: none
+voice103.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice103.wav,voice103,0,<age>: 30 <sex>: f <diagnoses>: healthy <medications>: none
+voice104.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice104.wav,voice104,0,<age>: 32 <sex>: m <diagnoses>: healthy <medications>: none
+voice105.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice105.wav,voice105,1,<age>: 36<sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice106.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice106.wav,voice106,1,<age>: 21 <sex>: m <diagnoses>: hypokinetic dysphonia <medications>: none
+voice107.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice107.wav,voice107,0,<age>: 32 <sex>: m <diagnoses>: healthy <medications>: none
+voice108.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice108.wav,voice108,0,<age>: 23 <sex>: m <diagnoses>: healthy <medications>: none
+voice109.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice109.wav,voice109,0,<age>: 49 <sex>: f <diagnoses>: healthy <medications>: none
+voice110.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice110.wav,voice110,0,<age>: 50 <sex>: m <diagnoses>: healthy <medications>: none
+voice111.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice111.wav,voice111,0,<age>: 36 <sex>: m <diagnoses>: healthy <medications>: none
+voice112.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice112.wav,voice112,1,<age>: 62 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice113.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice113.wav,voice113,1,<age>: 66 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice114.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice114.wav,voice114,0,<age>: 49 <sex>: m <diagnoses>: healthy <medications>: none
+voice115.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice115.wav,voice115,0,<age>: 35 <sex>: m <diagnoses>: healthy <medications>: none
+voice116.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice116.wav,voice116,1,<age>: 34 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice117.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice117.wav,voice117,1,<age>: 65 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice118.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice118.wav,voice118,1,<age>: 40 <sex>: m <diagnoses>: hypokinetic dysphonia <medications>: none
+voice119.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice119.wav,voice119,1,<age>: 47 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice120.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice120.wav,voice120,0,<age>: 64 <sex>: m <diagnoses>: healthy <medications>: none
+voice121.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice121.wav,voice121,1,<age>: 38 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice122.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice122.wav,voice122,1,<age>: 45 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice123.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice123.wav,voice123,0,<age>: 35 <sex>: f <diagnoses>: healthy <medications>: none
+voice124.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice124.wav,voice124,1,<age>: 64 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice125.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice125.wav,voice125,0,<age>: 36 <sex>: f <diagnoses>: healthy <medications>: none
+voice126.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice126.wav,voice126,1,<age>: 67 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice127.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice127.wav,voice127,1,<age>: 70 <sex>: m <diagnoses>: reflux laryngitis <medications>: none
+voice128.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice128.wav,voice128,1,<age>: 45 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice129.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice129.wav,voice129,1,<age>: 26 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice130.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice130.wav,voice130,1,<age>: 58 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice131.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice131.wav,voice131,1,<age>: 47 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice132.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice132.wav,voice132,1,<age>: 50 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice133.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice133.wav,voice133,1,<age>: 70 <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice134.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice134.wav,voice134,0,<age>: 45 <sex>: f <diagnoses>: healthy <medications>: none
+voice135.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice135.wav,voice135,1,<age>: 25 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice136.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice136.wav,voice136,1,<age>: 43 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice137.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice137.wav,voice137,1,<age>: 42 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice138.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice138.wav,voice138,1,<age>: 23 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice139.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice139.wav,voice139,0,<age>: 53 <sex>: f <diagnoses>: healthy <medications>: none
+voice140.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice140.wav,voice140,1,<age>: 50 <sex>: m <diagnoses>: hypokinetic dysphonia <medications>: none
+voice141.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice141.wav,voice141,1,<age>: 18 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice142.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice142.wav,voice142,1,<age>: 26 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice143.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice143.wav,voice143,1,<age>: 43 <sex>: f <diagnoses>: hyperkineti dysphonia <medications>: none
+voice144.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice144.wav,voice144,1,<age>: 22 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice145.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice145.wav,voice145,1,<age>: 54 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice146.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice146.wav,voice146,1,<age>: 70 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice147.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice147.wav,voice147,1,<age>: 43 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice148.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice148.wav,voice148,1,<age>: 70 <sex>: m <diagnoses>: hypokinetic dysphonia <medications>: none
+voice149.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice149.wav,voice149,1,<age>: 35 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice150.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice150.wav,voice150,1,<age>: 38 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice151.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice151.wav,voice151,1,<age>: 42 <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice152.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice152.wav,voice152,1,<age>: 51 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice153.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice153.wav,voice153,1,<age>: 43 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice154.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice154.wav,voice154,1,<age>: 46 <sex>: f <diagnoses>: reflux laryngitis <medications>: none
+voice155.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice155.wav,voice155,1,<age>: 33 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice156.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice156.wav,voice156,1,<age>: 47 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice157.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice157.wav,voice157,1,<age>: 46 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice158.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice158.wav,voice158,0,<age>: 45 <sex>: m <diagnoses>: healthy <medications>: none
+voice159.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice159.wav,voice159,1,<age>: 47 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice160.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice160.wav,voice160,1,<age>: 32 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice161.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice161.wav,voice161,1,<age>: 65 <sex>: m <diagnoses>: hypokinetic dysphonia <medications>: none
+voice162.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice162.wav,voice162,1,<age>: 55 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice163.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice163.wav,voice163,1,<age>: 44 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice164.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice164.wav,voice164,1,<age>: 65 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice165.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice165.wav,voice165,1,<age>: 55 <sex>: m <diagnoses>: hypokinetic dysphonia <medications>: none
+voice166.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice166.wav,voice166,1,<age>: 50 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice167.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice167.wav,voice167,1,<age>: 69 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice168.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice168.wav,voice168,1,<age>: 58 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice169.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice169.wav,voice169,1,<age>: 62 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice170.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice170.wav,voice170,1,<age>: 58 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice171.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice171.wav,voice171,1,<age>: 55 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice172.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice172.wav,voice172,1,<age>: 70 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice173.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice173.wav,voice173,1,<age>: 57 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice174.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice174.wav,voice174,1,<age>: 59 <sex>: m <diagnoses>: hypokinetic dysphonia <medications>: none
+voice175.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice175.wav,voice175,1,<age>: 55 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice176.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice176.wav,voice176,0,<age>: 23 <sex>: f <diagnoses>: healthy <medications>: none
+voice177.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice177.wav,voice177,0,<age>: 22 <sex>: f <diagnoses>: healthy <medications>: none
+voice178.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice178.wav,voice178,0,<age>: 20 <sex>: f <diagnoses>: healthy <medications>: none
+voice179.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice179.wav,voice179,0,<age>: 21 <sex>: f <diagnoses>: healthy <medications>: none
+voice180.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice180.wav,voice180,0,<age>: 26 <sex>: f <diagnoses>: healthy <medications>: none
+voice181.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice181.wav,voice181,0,<age>: 29 <sex>: f <diagnoses>: healthy <medications>: none
+voice182.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice182.wav,voice182,0,<age>: 23 <sex>: f <diagnoses>: healthy <medications>: none
+voice183.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice183.wav,voice183,0,<age>: 22 <sex>: f <diagnoses>: healthy <medications>: none
+voice184.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice184.wav,voice184,0,<age>: 23 <sex>: f <diagnoses>: healthy <medications>: none
+voice185.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice185.wav,voice185,1,<age>: 53 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice186.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice186.wav,voice186,1,<age>: 63 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice187.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice187.wav,voice187,1,<age>: 49 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice188.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice188.wav,voice188,1,<age>: 31 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice189.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice189.wav,voice189,1,<age>: 61 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice190.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice190.wav,voice190,1,<age>: 38 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice191.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice191.wav,voice191,1,<age>: 24 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice192.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice192.wav,voice192,1,<age>: 22 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice193.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice193.wav,voice193,1,<age>: 46 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice194.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice194.wav,voice194,1,<age>: 26 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice195.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice195.wav,voice195,0,<age>: 23 <sex>: f <diagnoses>: healthy <medications>: none
+voice196.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice196.wav,voice196,0,<age>: 57 <sex>: f <diagnoses>: healthy <medications>: none
+voice197.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice197.wav,voice197,0,<age>: 22 <sex>: f <diagnoses>: healthy <medications>: none
+voice198.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice198.wav,voice198,1,<age>: 32 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice199.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice199.wav,voice199,1,<age>: 26 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice200.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice200.wav,voice200,1,<age>: 57 <sex>: m <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice201.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice201.wav,voice201,1,<age>: 44 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice202.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice202.wav,voice202,1,<age>: 27 <sex>: f <diagnoses>: hypokinetic dysphonia <medications>: none
+voice203.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice203.wav,voice203,0,<age>: 22 <sex>: f <diagnoses>: healthy <medications>: none
+voice204.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice204.wav,voice204,0,<age>: 59 <sex>: f <diagnoses>: healthy <medications>: none
+voice205.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice205.wav,voice205,1,<age>: 30 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none
+voice206.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice206.wav,voice206,0,<age>: 22 <sex>: f <diagnoses>: healthy <medications>: none
+voice207.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice207.wav,voice207,0,<age>: 30 <sex>: f <diagnoses>: healthy <medications>: none
+voice208.wav,C:\BAJJI\vocal-biomarkers-ai\data\raw\voiced\wav\voice208.wav,voice208,1,<age>: 39 <sex>: f <diagnoses>: hyperkinetic dysphonia <medications>: none

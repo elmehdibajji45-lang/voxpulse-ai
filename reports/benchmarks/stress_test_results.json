@@ -1,0 +1,30 @@
+[
+  {
+    "snr_db": 20.0,
+    "acc_without_gate": 0.5,
+    "auc_without_gate": 0.0,
+    "acc_with_gate": 0.5,
+    "gate_rejection_rate_pct": 0.0
+  },
+  {
+    "snr_db": 15.0,
+    "acc_without_gate": 0.5,
+    "auc_without_gate": 0.0044,
+    "acc_with_gate": 0.5,
+    "gate_rejection_rate_pct": 0.0
+  },
+  {
+    "snr_db": 10.0,
+    "acc_without_gate": 0.5,
+    "auc_without_gate": 1.0,
+    "acc_with_gate": 0.5,
+    "gate_rejection_rate_pct": 0.0
+  },
+  {
+    "snr_db": 5.0,
+    "acc_without_gate": 0.5,
+    "auc_without_gate": 0.24,
+    "acc_with_gate": null,
+    "gate_rejection_rate_pct": 100.0
+  }
+]
